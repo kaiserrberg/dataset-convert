@@ -1,0 +1,31 @@
+{
+  "name": "dataset-convert",
+  "version": "0.1.0",
+  "description": "Convert LLM training datasets between ShareGPT, OpenAI messages, Alpaca, DPO, ChatML, Vicuna, Hugging Face conversations and plain corpora through one lossless intermediate form.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }
+  },
+  "bin": { "dataset-convert": "./dist/cli.js" },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["llm", "dataset", "fine-tuning", "sharegpt", "alpaca", "dpo", "chatml", "jsonl", "openai"],
+  "license": "MIT",
+  "author": "kaiserrberg",
+  "repository": { "type": "git", "url": "git+https://github.com/kaiserrberg/dataset-convert.git" },
+  "homepage": "https://github.com/kaiserrberg/dataset-convert#readme",
+  "bugs": { "url": "https://github.com/kaiserrberg/dataset-convert/issues" },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
